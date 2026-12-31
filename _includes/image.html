@@ -1,4 +1,4 @@
 <figure class="post-figure">
-  <img src="{{ base.siteurl }}/{{ include.src }}" alt="{{ include.alt }}">
+  <img src="{{ base.siteurl }}/{{ include.src }}" alt="{{ include.alt }}"{% if include.width %} style="width: {{ include.width }}"{% endif %}>
   <figcaption>{{ include.caption }}</figcaption>
 </figure>
