@@ -25,6 +25,7 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency "jekyll-sitemap", "~> 1.4"
   spec.add_runtime_dependency "jekyll-paginate", "~> 1.1"
   spec.add_runtime_dependency "jekyll-spaceship", "~> 0.10"
+  spec.add_runtime_dependency "bigdecimal"
   spec.add_runtime_dependency "logger"
   spec.add_runtime_dependency "ostruct"
 end
